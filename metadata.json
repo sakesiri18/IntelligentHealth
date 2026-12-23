@@ -1,0 +1,6 @@
+{
+  "name": "MediAdmin AI",
+  "description": "Guest-ready healthcare administration workspace with fictional sample data for patient registration, appointment scheduling, billing, and AI assistant demos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
